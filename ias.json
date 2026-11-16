@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-09",
-  "cotacaoReserva": 5.52,
+  "atualizado": "2026-11-16",
+  "cotacaoReserva": 5.65,
   "iof": 0.035,
-  "aviso": "Preços conferidos em 09/11/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
+  "aviso": "Preços conferidos em 16/11/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
   "categorias": [
     {
       "id": "chat",
@@ -144,7 +144,7 @@
         {
           "nome": "Google AI Plus",
           "brl": 24.99,
-          "obs": "Modelo Flash e 400 GB; a partir de 13/11/2026 deixa de incluir o modelo Pro"
+          "obs": "Modelo Flash e 400 GB; desde 13/11/2026 não inclui mais o modelo Pro"
         },
         {
           "nome": "Google AI Pro",
