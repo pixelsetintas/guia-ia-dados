@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-16",
-  "cotacaoReserva": 5.65,
+  "atualizado": "2026-11-23",
+  "cotacaoReserva": 5.92,
   "iof": 0.035,
-  "aviso": "Preços conferidos em 16/11/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
+  "aviso": "Preços conferidos em 23/11/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
   "categorias": [
     {
       "id": "chat",
@@ -390,7 +390,7 @@
         "Peça respostas rápidas, ideias ou imagens"
       ],
       "fortes": [
-        "Grátis e já instalado no WhatsApp",
+        "Grátis e já instalado no WhatsApp (planos pagos Meta One opcionais)",
         "Cria imagens rapidamente"
       ],
       "limites": [
@@ -407,7 +407,17 @@
         {
           "nome": "Grátis",
           "brl": 0,
-          "obs": "Planos pagos Meta One em teste só em alguns países, ainda não no Brasil"
+          "obs": "O uso básico do Meta AI continua grátis"
+        },
+        {
+          "nome": "Meta One Core",
+          "brl": 32,
+          "obs": "Mais imagens e vídeos com Meta AI e recursos extras no Instagram, WhatsApp e Facebook"
+        },
+        {
+          "nome": "Meta One Premium",
+          "brl": 97,
+          "obs": "Tudo do Core com o maior limite de criação com Meta AI"
         }
       ],
       "prompts": [
@@ -417,15 +427,15 @@
     },
     {
       "id": "lechat",
-      "nome": "Le Chat",
+      "nome": "Mistral Vibe",
       "empresa": "Mistral AI (França)",
       "categoria": "chat",
       "cor": "#FA520F",
       "site": "https://chat.mistral.ai",
       "pacote": "ai.mistral.chat",
-      "resumo": "Assistente europeu da Mistral. Muito rápido, com foco em privacidade e regras europeias.",
+      "resumo": "Assistente europeu da Mistral (antigo Le Chat, renomeado em maio de 2026). Muito rápido, com foco em privacidade e regras europeias.",
       "comoUsar": [
-        "Baixe o app Le Chat ou acesse chat.mistral.ai",
+        "Baixe o app Mistral Vibe (antigo Le Chat) ou acesse chat.mistral.ai",
         "Use como um assistente de conversa comum"
       ],
       "fortes": [
@@ -447,7 +457,8 @@
         },
         {
           "nome": "Pro",
-          "usd": 14.99
+          "usd": 14.99,
+          "obs": "Até 6x mais mensagens que o grátis; estudantes pagam US$ 5,99"
         }
       ],
       "prompts": [
