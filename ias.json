@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-30",
-  "cotacaoReserva": 5.52,
+  "atualizado": "2026-12-07",
+  "cotacaoReserva": 5.71,
   "iof": 0.035,
-  "aviso": "Preços conferidos em 30/11/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
+  "aviso": "Preços conferidos em 07/12/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
   "categorias": [
     {
       "id": "chat",
@@ -120,7 +120,7 @@
         "Integração total com serviços Google",
         "Gemini Live com câmera e tela",
         "Planos pagos incluem armazenamento no Google One",
-        "Gera vídeos com Veo nos planos pagos"
+        "Gera vídeos com Gemini Omni nos planos pagos"
       ],
       "limites": [
         "Recursos mais novos chegam antes em inglês",
@@ -144,25 +144,25 @@
         {
           "nome": "Google AI Plus",
           "brl": 24.99,
-          "obs": "Modelo Flash e 400 GB; desde 13/11/2026 não inclui mais o modelo Pro"
+          "obs": "Gemini 4 Hydrogen, vídeos limitados com Gemini Omni Flash e 400 GB; desde 13/11/2026 não inclui mais o modelo Pro"
         },
         {
           "nome": "Google AI Pro",
           "brl": 96.99,
           "usd": 19.99,
-          "obs": "Gemini 4 Argon, modelo Pro, Veo 3.1 Lite e 5 TB"
+          "obs": "Gemini 4 Neon (substituiu o Argon e o 3.1 Pro em 18/11/2026), vídeos com Gemini Omni Flash e 5 TB"
         },
         {
           "nome": "Google AI Ultra 5x",
           "brl": 779.9,
           "usd": 100,
-          "obs": "Limites 5x maiores que o Pro, Veo 3.1 e 20 TB"
+          "obs": "Gemini 4 Carbon, limites 5x maiores que o Pro e 10.000 créditos do Flow"
         },
         {
           "nome": "Google AI Ultra 20x",
           "brl": 999.9,
           "usd": 200,
-          "obs": "Limites 20x maiores que o Pro"
+          "obs": "Gemini 4 Carbon, limites 20x maiores que o Pro e 25.000 créditos do Flow"
         }
       ],
       "prompts": [
@@ -270,6 +270,12 @@
           "brl": 109,
           "usd": 19.99,
           "obs": "Office + Copilot nos apps; R$ 1.089 no anual"
+        },
+        {
+          "nome": "Microsoft 365 Pro",
+          "brl": 549,
+          "usd": 99.99,
+          "obs": "Tudo do Premium com os maiores limites do Copilot e 5 TB; só cobrança mensal"
         }
       ],
       "prompts": [
@@ -742,15 +748,18 @@
         },
         {
           "nome": "Standard",
-          "usd": 9.99
+          "usd": 9.99,
+          "obs": "2.000 créditos/mês"
         },
         {
           "nome": "Pro",
-          "usd": 19.99
+          "usd": 19.99,
+          "obs": "4.000 créditos/mês"
         },
         {
-          "nome": "Premium",
-          "usd": 199.99
+          "nome": "Pro Plus",
+          "usd": 49.99,
+          "obs": "10.000 créditos/mês; o Premium (US$ 199,99) agora é só para equipes"
         }
       ],
       "prompts": [
@@ -911,12 +920,12 @@
     },
     {
       "id": "veo",
-      "nome": "Google Veo (Flow)",
+      "nome": "Google Flow (Gemini Omni)",
       "empresa": "Google",
       "categoria": "video",
       "cor": "#34A853",
       "site": "https://labs.google/flow",
-      "resumo": "Modelo de vídeo do Google, com áudio. Usado no app Gemini e no Flow, para criar cenas de filme.",
+      "resumo": "Gerador de vídeos do Google, com áudio. O Gemini Omni Flash substituiu o Veo 3.1 no app Gemini; o Flow serve para montar cenas de filme.",
       "comoUsar": [
         "No app Gemini, escolha 'Vídeo' e descreva",
         "Ou use o Flow (labs.google/flow) para montar cenas"
@@ -934,14 +943,19 @@
       ],
       "planos": [
         {
+          "nome": "Incluso no Google AI Plus",
+          "brl": 24.99,
+          "obs": "Gemini Omni Flash com acesso limitado e 200 créditos do Flow"
+        },
+        {
           "nome": "Incluso no Google AI Pro",
           "brl": 96.99,
-          "obs": "Veo 3.1 Lite e 1.000 créditos do Flow"
+          "obs": "Gemini Omni Flash e 1.000 créditos do Flow"
         },
         {
           "nome": "Incluso no Google AI Ultra",
           "brl": 779.9,
-          "obs": "Veo 3.1 completo e 10.000+ créditos do Flow"
+          "obs": "Limites maiores e 10.000 créditos do Flow (25.000 no Ultra 20x)"
         }
       ],
       "prompts": [
