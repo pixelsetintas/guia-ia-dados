@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-07",
-  "cotacaoReserva": 5.71,
+  "atualizado": "2026-12-14",
+  "cotacaoReserva": 5.77,
   "iof": 0.035,
-  "aviso": "Preços conferidos em 07/12/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
+  "aviso": "Preços conferidos em 14/12/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
   "categorias": [
     {
       "id": "chat",
@@ -292,7 +292,7 @@
       "cor": "#1F1F1F",
       "site": "https://grok.com",
       "pacote": "ai.x.grok",
-      "resumo": "A IA da xAI, integrada ao X (Twitter). Desde outubro de 2026 é vendida na X Subscription, que junta Grok, Cursor e benefícios do X num só plano.",
+      "resumo": "A IA da xAI, integrada ao X (Twitter). Desde outubro de 2026 é vendida na X Subscription, que junta Grok, Grok Build (antigo Cursor) e benefícios do X num só plano.",
       "comoUsar": [
         "Use o app Grok, grok.com ou o botão Grok dentro do X",
         "Pergunte sobre notícias e assuntos do momento"
@@ -318,7 +318,7 @@
         {
           "nome": "X Subscription Plus",
           "usd": 8,
-          "obs": "Uso básico de Grok e Cursor"
+          "obs": "Uso básico de Grok e Grok Build"
         },
         {
           "nome": "X Subscription Premium",
@@ -1114,14 +1114,14 @@
     },
     {
       "id": "cursor",
-      "nome": "Cursor",
-      "empresa": "Anysphere (vendido com o Grok)",
+      "nome": "Grok Build (antigo Cursor)",
+      "empresa": "SpaceX/xAI (antiga Anysphere)",
       "categoria": "codigo",
       "cor": "#111111",
       "site": "https://cursor.com",
-      "resumo": "Editor de código com IA embutida, capaz de alterar vários arquivos do projeto de uma vez. Desde outubro de 2026 os planos são os mesmos da X Subscription (junto com o Grok).",
+      "resumo": "Editor de código com IA embutida, capaz de alterar vários arquivos do projeto de uma vez. Era o Cursor e passou a se chamar Grok Build em 30/11/2026 (o logo continua o mesmo). Os planos são os mesmos da X Subscription (junto com o Grok).",
       "comoUsar": [
-        "Baixe o Cursor para Windows/Mac",
+        "Baixe o Grok Build (antigo Cursor) para Windows/Mac",
         "Abra a pasta do projeto",
         "Peça mudanças no painel de agente"
       ],
