@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-14",
-  "cotacaoReserva": 5.77,
+  "atualizado": "2026-12-21",
+  "cotacaoReserva": 5.66,
   "iof": 0.035,
-  "aviso": "Preços conferidos em 14/12/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
+  "aviso": "Preços conferidos em 21/12/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
   "categorias": [
     {
       "id": "chat",
@@ -144,7 +144,7 @@
         {
           "nome": "Google AI Plus",
           "brl": 24.99,
-          "obs": "Gemini 4 Hydrogen, vídeos limitados com Gemini Omni Flash e 400 GB; desde 13/11/2026 não inclui mais o modelo Pro"
+          "obs": "Gemini Helium (substituiu o Hydrogen em 18/12/2026), vídeos limitados com Gemini Omni Flash e 400 GB; desde 13/11/2026 não inclui mais o modelo Pro"
         },
         {
           "nome": "Google AI Pro",
@@ -701,12 +701,17 @@
         {
           "nome": "Plus",
           "usd": 20,
-          "obs": "US$ 15/mês no plano anual"
+          "obs": "US$ 16/mês no plano anual"
         },
         {
           "nome": "Pro",
           "usd": 60,
-          "obs": "US$ 42/mês no plano anual"
+          "obs": "US$ 48/mês no plano anual"
+        },
+        {
+          "nome": "Max",
+          "usd": 125,
+          "obs": "Cerca do dobro de créditos do Pro; US$ 99/mês no plano anual"
         }
       ],
       "prompts": [
