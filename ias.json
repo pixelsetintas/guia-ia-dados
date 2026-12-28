@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-21",
-  "cotacaoReserva": 5.66,
+  "atualizado": "2026-12-28",
+  "cotacaoReserva": 5.65,
   "iof": 0.035,
-  "aviso": "Preços conferidos em 21/12/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
+  "aviso": "Preços conferidos em 28/12/2026 em páginas oficiais e guias de preços. Valores em US$ são convertidos pela cotação do dia + IOF de 3,5% (cartão internacional). Confirme no site oficial antes de assinar.",
   "categorias": [
     {
       "id": "chat",
@@ -464,7 +464,12 @@
         {
           "nome": "Pro",
           "usd": 14.99,
-          "obs": "Até 6x mais mensagens que o grátis; estudantes pagam US$ 5,99"
+          "obs": "Até 6x mais mensagens que o grátis"
+        },
+        {
+          "nome": "Max",
+          "usd": 74.99,
+          "obs": "Novo em 22/12/2026: 5x o uso do Pro, modelos Mistral 5 Flash e Nano, prioridade nos horários de pico e US$ 75/mês em créditos de API"
         }
       ],
       "prompts": [
@@ -916,7 +921,7 @@
         {
           "nome": "Ultra",
           "usd": 180,
-          "obs": "26.000 créditos/mês; só no plano mensal"
+          "obs": "26.000 créditos/mês; só no plano mensal; pode ter sido trocado pelo Ultra+ (verifique)"
         }
       ],
       "prompts": [
